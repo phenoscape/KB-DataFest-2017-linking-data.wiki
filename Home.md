@@ -10,8 +10,7 @@ The goal of our subgroup was to integrate museum specimen data into Phenoscape, 
 
 3. We then merged taxon information from iDigBio to taxa from the character matrices, using x,y, and z.
 
-4. We developed PhenoMap using the Shiny app R package. Customizable for taxa and characters, and contains panels for a map the displays specimen distributions, phylogeny/character viewer that displays specimen counts and mapped characters.  
-
+4. We developed the PhenoMap browser using the Shiny app R package, which integrates data on specimens, distributions, taxa, and characters. It displays three panels: 1, a world map with pick lists for taxa and characters; 2, a phylogeny browser that displays character and specimen data available for tips, and a heatmap that displays counts of specimens for a chosen character/taxon combination. 
 
 ## Outcomes and Conclusions
 
