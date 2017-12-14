@@ -2,6 +2,12 @@
 
 The goal of our subgroup was to integrate museum specimen data into Phenoscape, which would allow us to link to geographic location, images, and other metadata. Our initial target was to connect specimen and taxon information from [iDigBio](https://www.idigbio.org/) to Phenoscape character matrices. 
 
+Team members
+* Martha Kandziora
+* Matt Collins
+* Rebecca Tarvin
+* Wasila Dahdul
+
 ## What we did
 
 1. Matching specimen information from Phenoscape and iDigBio. We first attempted to link the specimen identifiers for taxa recorded in Phenoscape to link phenotypes directly to specimens in iDigBio. This was a little successful with about 3000 of 12000 records being linked. See https://github.com/phenoscape/KB-DataFest-2017-linking-data/blob/master/Phenoscape_to_iDigBio.ipynb. We decided instead to match on taxa in Phenoscape's character matrices (see 2, below), and display available specimens from iDigbio for these taxa.
