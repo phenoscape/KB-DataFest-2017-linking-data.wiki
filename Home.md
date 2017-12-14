@@ -19,7 +19,7 @@ Team members
 4. We developed the PhenoMap browser using the Shiny app R package, which integrates data on specimens, distributions, taxa, and characters. It displays three panels:
 * Map with pick lists for taxa and characters. Selecting multiple taxa displays the set characters shared by all.
 * Phylogeny browser that displays character and specimen data available for tips.
-* Heatmap that displays the counts of specimens for a chosen taxon, and the counts of specimens characters for character and taxon combination. 
+* Heatmap that displays the counts of specimens for a chosen taxon (genus), and the counts of specimens characters for character and taxon combination. 
 
 ## Outcomes and Conclusions
 
