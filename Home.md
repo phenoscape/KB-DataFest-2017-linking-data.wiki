@@ -1,5 +1,7 @@
 ## Welcome to the KB-DataFest-2017-linking-data wiki!
 
+The goal of our subgroup was to integrate museum specimen data into Phenoscape, which would allow us to link to geographic location, images, and other metadata. Our initial target was to connect specimen and taxon information from [iDigBio](https://www.idigbio.org/) to Phenoscape character matrices. 
+
 ## What we did
 
 1. Matching specimen information from Phenoscape and iDigBio. We first attempted to link the specimen identifiers for taxa recorded in Phenoscape to link phenotypes directly to specimens in iDigBio. This was a little successful with about 3000 of 12000 records being linked. See https://github.com/phenoscape/KB-DataFest-2017-linking-data/blob/master/Phenoscape_to_iDigBio.ipynb
