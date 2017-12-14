@@ -1,6 +1,6 @@
 ## Welcome to the KB-DataFest-2017-linking-data wiki!
 
-The goal of our subgroup was to integrate museum specimen data into Phenoscape, which would allow us to link to geographic location, images, and other metadata. Our initial target was to connect specimen and taxon information from [iDigBio](https://www.idigbio.org/) to Phenoscape character matrices. 
+The goal of our subgroup was to integrate character data from Phenoscape to museum specimen data, which would allow us to link phenotypes to geographic location, images, and other metadata. Our initial target was to connect specimen and taxon information from [iDigBio](https://www.idigbio.org/) to Phenoscape character matrices. 
 
 Team members
 * Martha Kandziora
