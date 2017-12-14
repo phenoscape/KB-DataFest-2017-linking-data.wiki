@@ -25,6 +25,6 @@ Team members
 
 ## For Next Time
 
+1. When data is entered into Pehnoscape, use a true GUID to identify specimens similar to how ontological terms are identified with GUIDs. [iDigBio's](https://www.idigbio.org/content/guid-guide-data-providers-0) or [GBIF's](https://www.gbif.org/document/80575/a-beginners-guide-to-persistent-identifiers) GUID document is a good guide that museum collections are following. The Darwin Core [occurrenceID](https://terms.tdwg.org/wiki/dwc:occurrenceID) field (despite the weak guidance in the documentation is actually implemented as a GUID by most people) is likely the best GUID.
 1. Decide at what taxonomic level people want to see this information at. Phenoscape's data is mostly at the family to species level. Do higher levels like order make sense? If so, the full taxonomy from iDigBio (or elsewhere) will need to be preserved when formatting the data.
-
-2. Decide whether to allow users to view the specimens that match between Phenoscape and iDigBio. Though sparse in number, this would allow a user to view the geographic distributions of specimens directly referenced by an author in a species description or phylogenetic analysis, relative to all specimens available and their distributions from iDigBio.
+1. Decide whether to allow users to view the specimens that match between Phenoscape and iDigBio. Though sparse in number, this would allow a user to view the geographic distributions of specimens directly referenced by an author in a species description or phylogenetic analysis, relative to all specimens available and their distributions from iDigBio.
