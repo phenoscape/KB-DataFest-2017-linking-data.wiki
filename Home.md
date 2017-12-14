@@ -10,13 +10,13 @@ The goal of our subgroup was to integrate museum specimen data into Phenoscape, 
 
 3. We then merged taxon information from iDigBio to taxa from the character matrices, using x,y, and z.
 
-4. We developed the PhenoMap browser using the Shiny app R package, which integrates data on specimens, distributions, taxa, and characters. It displays three panels: 1, a world map with pick lists for taxa and characters; 2, a phylogeny browser that displays character and specimen data available for tips, and a heatmap that displays counts of specimens for a chosen character/taxon combination. 
+4. We developed the PhenoMap browser using the Shiny app R package, which integrates data on specimens, distributions, taxa, and characters. It displays three panels: 1, a world map with pick lists for taxa and characters; 2, a phylogeny browser that displays character and specimen data available for tips, and a heatmap that displays the counts of specimens for a chosen taxon, and the counts of specimens characters for character and taxon combination. 
 
 ## Outcomes and Conclusions
 
 
 ## For Next Time
 
-1. Decide at what taxonomic level people want to see this information at. Phenoscape's data is mostly at the family - species level. Do higher levels like order make sense? If so, the full taxonomy from iDigBio (or elsewhere) will need to be preserved when formatting the data.
+1. Decide at what taxonomic level people want to see this information at. Phenoscape's data is mostly at the family to species level. Do higher levels like order make sense? If so, the full taxonomy from iDigBio (or elsewhere) will need to be preserved when formatting the data.
 
 2. Decide whether to allow users to view the specimens that match between Phenoscape and iDigBio. Though sparse in number, this would allow a user to view the geographic distributions of specimens directly referenced by an author in a species description or phylogenetic analysis, relative to all specimens available and their distributions from iDigBio.
