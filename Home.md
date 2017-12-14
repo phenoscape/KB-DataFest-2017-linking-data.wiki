@@ -14,7 +14,7 @@ Team members
 
 2. Next, we obtained two synthetic presence/absence matrices using Phenoscape's [OntoTrace](http://kb.phenoscape.org/#/ontotrace) tool for paired fins (3 characters and 3,047 taxa) and forelimb phenotypes (11 characters, 857 taxa). The data for these matricies has been uploaded to the [data directory](https://github.com/phenoscape/KB-DataFest-2017-linking-data/tree/master/data).
 
-3. We then merged taxon information from iDigBio to taxa from the character matrices, using x,y, and z using infrastructure from [GUODA](http://guoda.bio/jupyter/) in a [Python Jupyter notebook](https://github.com/phenoscape/KB-DataFest-2017-linking-data/blob/master/Build_Specimen_List_by_Taxonomy.ipynb)
+3. We then merged taxon information from iDigBio to taxa from the character matrices, using x,y, and z using infrastructure from [GUODA](http://guoda.bio/jupyter/) in a [Python Jupyter notebook](https://github.com/phenoscape/KB-DataFest-2017-linking-data/blob/master/Build_Specimen_List_by_Taxonomy.ipynb). The full dataset was about 250MB so it is [available from a web server](http://elk.acis.ufl.edu/pheno_specimen_with_chars.csv.gz) and not the github repo.
 
 4. We developed the [PhenoMap browser](https://github.com/phenoscape/KB-DataFest-2017-linking-data/tree/master/phenomap) using the Shiny app R package, which integrates data on specimens, distributions, taxa, and characters. It displays three panels:
 * Map with pick lists for taxa and characters. Selecting multiple taxa displays the set characters shared by all.
