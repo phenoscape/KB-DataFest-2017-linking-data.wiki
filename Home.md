@@ -2,7 +2,7 @@
 
 ## What we did
 
-1. The first thing we attempted was to use the specimen identifiers kept during the first phase of the project to link characters directly to specimens in iDigBio. This was a little successful with about 3000 of 12000 records being linked. See https://github.com/phenoscape/KB-DataFest-2017-linking-data/blob/master/Phenoscape_to_iDigBio.ipynb
+1. The first thing we attempted was to use the specimen identifiers for taxa recorded in Phenoscape to link phenotypes directly to specimens in iDigBio. This was a little successful with about 3000 of 12000 records being linked. See https://github.com/phenoscape/KB-DataFest-2017-linking-data/blob/master/Phenoscape_to_iDigBio.ipynb
 
 
 ## Outcomes and Conclusions
