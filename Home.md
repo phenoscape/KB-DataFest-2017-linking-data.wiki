@@ -16,7 +16,7 @@ Team members
 
 3. We then merged taxon information from iDigBio to taxa from the character matrices, using x,y, and z.
 
-4. We developed the PhenoMap browser using the Shiny app R package, which integrates data on specimens, distributions, taxa, and characters. It displays three panels:
+4. We developed the [PhenoMap browser](https://github.com/phenoscape/KB-DataFest-2017-linking-data/tree/master/phenomap) using the Shiny app R package, which integrates data on specimens, distributions, taxa, and characters. It displays three panels:
 * Map with pick lists for taxa and characters. Selecting multiple taxa displays the set characters shared by all.
 * Phylogeny browser that displays character and specimen data available for tips.
 * Heatmap that displays the counts of specimens for a chosen taxon (genus), and the counts of specimens characters for character and taxon combination. 
