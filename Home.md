@@ -10,7 +10,7 @@ Team members
 
 ## What we did
 
-1. Matching specimen information from Phenoscape and iDigBio. We first attempted to link the specimen identifiers for taxa recorded in Phenoscape to link phenotypes directly to specimens in iDigBio. This was a little successful with about 3000 of 12000 records being linked. See https://github.com/phenoscape/KB-DataFest-2017-linking-data/blob/master/Phenoscape_to_iDigBio.ipynb. We decided instead to match on taxa in Phenoscape's character matrices (see 2, below), and display available specimens from iDigbio for these taxa.
+1. Matching specimen information from Phenoscape and iDigBio. We first attempted to link the specimen identifiers for taxa recorded in Phenoscape to link phenotypes directly to specimens in iDigBio. This was a little successful with about 3000 of 12000 records being linked. A [Jupyter notebook](https://github.com/phenoscape/KB-DataFest-2017-linking-data/blob/master/Phenoscape_to_iDigBio.ipynb) describes the linking and outcomes. We decided instead to match on taxa in Phenoscape's character matrices (see 2, below), and display available specimens from iDigbio for these taxa.
 
 2. Next, we obtained two synthetic presence/absence matrices using Phenoscape's [OntoTrace](http://kb.phenoscape.org/#/ontotrace) tool for paired fins (3 characters and 3,047 taxa) and forelimb phenotypes (11 characters, 857 taxa) (see [Data](KB-DataFest-2017-linking-data/Data)).
 
