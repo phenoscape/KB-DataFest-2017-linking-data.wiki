@@ -8,7 +8,10 @@ The goal of our subgroup was to integrate museum specimen data into Phenoscape, 
 
 2. Next, we obtained two synthetic presence/absence matrices using Phenoscape's [OntoTrace](http://kb.phenoscape.org/#/ontotrace) tool for paired fins (3 characters and 3,047 taxa) and forelimb phenotypes (11 characters, 857 taxa) (see [Data](KB-DataFest-2017-linking-data/Data)).
 
-3. 
+3. We then merged taxon information from iDigBio to taxa from the character matrices, using x,y, and z.
+
+4. We developed PhenoMap using the Shiny app R package. Customizable for taxa and characters, and contains panels for a map the displays specimen distributions, phylogeny/character viewer that displays specimen counts and mapped characters.  
+
 
 ## Outcomes and Conclusions
 
@@ -16,3 +19,5 @@ The goal of our subgroup was to integrate museum specimen data into Phenoscape, 
 ## For Next Time
 
 1. Decide at what taxonomic level people want to see this information at. Phenoscape's data is mostly at the family - species level. Do higher levels like order make sense? If so, the full taxonomy from iDigBio (or elsewhere) will need to be preserved when formatting the data.
+
+2. Decide whether to allow users to view the specimens that match between Phenoscape and iDigBio. Though sparse in number, this would allow a user to view the geographic distributions of specimens directly referenced by an author in a species description or phylogenetic analysis. 
