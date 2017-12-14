@@ -20,4 +20,4 @@ The goal of our subgroup was to integrate museum specimen data into Phenoscape, 
 
 1. Decide at what taxonomic level people want to see this information at. Phenoscape's data is mostly at the family - species level. Do higher levels like order make sense? If so, the full taxonomy from iDigBio (or elsewhere) will need to be preserved when formatting the data.
 
-2. Decide whether to allow users to view the specimens that match between Phenoscape and iDigBio. Though sparse in number, this would allow a user to view the geographic distributions of specimens directly referenced by an author in a species description or phylogenetic analysis. 
+2. Decide whether to allow users to view the specimens that match between Phenoscape and iDigBio. Though sparse in number, this would allow a user to view the geographic distributions of specimens directly referenced by an author in a species description or phylogenetic analysis, relative to all specimens available and their distributions from iDigBio.
